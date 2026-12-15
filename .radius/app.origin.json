@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-12-15T23:47:21.238Z",
+  "sourceCommit": "598e181ef11463b77b97d1831aede779fd42376b",
+  "skillVersion": "0.7.1",
+  "radiusVersion": "0.63",
+  "appBicepHash": "sha256:26b419a0c7ddbf3c0dcc0fb4b8c28fb21773a5fa5dc0978669c81478799d1f7c",
+  "stage": "model"
+}
